@@ -8,4 +8,4 @@ solana-projects keeps forks of Solana hackathon and agent projects in one place,
 - [billpaydotai](https://github.com/solana-projects/billpaydotai): AI agent that processes logistics invoices and pays them on Solana.
 - [chainprobe](https://github.com/solana-projects/chainprobe): forensic analysis tool for Solana that follows transaction flows and flags suspicious wallet behavior. [Live demo](https://chainprobe.vercel.app).
 
-Built by [Kamal](https://github.com/kamalbuilds).
+Maintained by [Kamal](https://github.com/kamalbuilds).
